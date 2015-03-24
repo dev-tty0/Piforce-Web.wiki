@@ -39,8 +39,11 @@ In order to create more room on your SD card to put lots of games, the card need
 
 Once done, the card can be used in Windows/Linux/OSx, and there is a /roms directory where the games that you own should be placed.
 
-Using the image is very simple:
+
 # Usage
+
+Using the image is very simple:
+
 - On powerup, a wireless network called 'naomi' will be created, you can connect to this with the password 'segarocks' using your phone/laptop/tablet.
 - Then visit any page (gg.com, asda.org, a.uk etc) and you will be automatically re-directed to a webpage showing clickable images and links to the games which are on your card. 
 - Selecting the image or link will load the game. 
